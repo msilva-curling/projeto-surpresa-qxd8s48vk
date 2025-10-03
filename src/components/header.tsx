@@ -46,7 +46,7 @@ export const Header = () => {
               <DropdownMenuSeparator />
               <DropdownMenuItem onSelect={() => setSettingsOpen(true)}>
                 <Settings className="mr-2 h-4 w-4" />
-                <span>Configurações</span>
+                <span>Configuraçõessss</span>
               </DropdownMenuItem>
               <DropdownMenuItem>
                 <LogOut className="mr-2 h-4 w-4" />
